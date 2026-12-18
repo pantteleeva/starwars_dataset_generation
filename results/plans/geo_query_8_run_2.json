@@ -1,0 +1,134 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Limit",
+   "Parallel Aware": false,
+   "Startup Cost": 2364.73,
+   "Total Cost": 2364.76,
+   "Plan Rows": 10,
+   "Plan Width": 27,
+   "Actual Startup Time": 59.786,
+   "Actual Total Time": 59.796,
+   "Actual Rows": 10,
+   "Actual Loops": 1,
+   "Plans": [
+    {
+     "Node Type": "Sort",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 2364.73,
+     "Total Cost": 2364.8,
+     "Plan Rows": 26,
+     "Plan Width": 27,
+     "Actual Startup Time": 59.785,
+     "Actual Total Time": 59.791,
+     "Actual Rows": 10,
+     "Actual Loops": 1,
+     "Sort Key": [
+      "(count(c.id)) DESC"
+     ],
+     "Sort Method": "top-N heapsort",
+     "Sort Space Used": 26,
+     "Sort Space Type": "Memory",
+     "Plans": [
+      {
+       "Node Type": "Aggregate",
+       "Strategy": "Hashed",
+       "Partial Mode": "Simple",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Startup Cost": 2363.91,
+       "Total Cost": 2364.17,
+       "Plan Rows": 26,
+       "Plan Width": 27,
+       "Actual Startup Time": 59.726,
+       "Actual Total Time": 59.748,
+       "Actual Rows": 26,
+       "Actual Loops": 1,
+       "Group Key": [
+        "s.id"
+       ],
+       "Planned Partitions": 0,
+       "HashAgg Batches": 1,
+       "Peak Memory Usage": 24,
+       "Disk Usage": 0,
+       "Plans": [
+        {
+         "Node Type": "Hash Join",
+         "Parent Relationship": "Outer",
+         "Parallel Aware": false,
+         "Join Type": "Right",
+         "Startup Cost": 1.58,
+         "Total Cost": 2238.91,
+         "Plan Rows": 25000,
+         "Plan Width": 23,
+         "Actual Startup Time": 0.053,
+         "Actual Total Time": 42.226,
+         "Actual Rows": 25000,
+         "Actual Loops": 1,
+         "Inner Unique": true,
+         "Hash Cond": "(c.id_settlement = s.id)",
+         "Plans": [
+          {
+           "Node Type": "Seq Scan",
+           "Parent Relationship": "Outer",
+           "Parallel Aware": false,
+           "Relation Name": "character",
+           "Alias": "c",
+           "Startup Cost": 0.0,
+           "Total Cost": 2161.0,
+           "Plan Rows": 25000,
+           "Plan Width": 8,
+           "Actual Startup Time": 0.012,
+           "Actual Total Time": 11.683,
+           "Actual Rows": 25000,
+           "Actual Loops": 1
+          },
+          {
+           "Node Type": "Hash",
+           "Parent Relationship": "Inner",
+           "Parallel Aware": false,
+           "Startup Cost": 1.26,
+           "Total Cost": 1.26,
+           "Plan Rows": 26,
+           "Plan Width": 19,
+           "Actual Startup Time": 0.035,
+           "Actual Total Time": 0.037,
+           "Actual Rows": 26,
+           "Actual Loops": 1,
+           "Hash Buckets": 1024,
+           "Original Hash Buckets": 1024,
+           "Hash Batches": 1,
+           "Original Hash Batches": 1,
+           "Peak Memory Usage": 10,
+           "Plans": [
+            {
+             "Node Type": "Seq Scan",
+             "Parent Relationship": "Outer",
+             "Parallel Aware": false,
+             "Relation Name": "settlement",
+             "Alias": "s",
+             "Startup Cost": 0.0,
+             "Total Cost": 1.26,
+             "Plan Rows": 26,
+             "Plan Width": 19,
+             "Actual Startup Time": 0.021,
+             "Actual Total Time": 0.026,
+             "Actual Rows": 26,
+             "Actual Loops": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 0.422,
+  "Triggers": [],
+  "Execution Time": 59.864
+ }
+]

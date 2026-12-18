@@ -1,0 +1,42 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Bitmap Heap Scan",
+   "Parallel Aware": false,
+   "Relation Name": "character",
+   "Alias": "c",
+   "Startup Cost": 19.21,
+   "Total Cost": 5629.81,
+   "Plan Rows": 2,
+   "Plan Width": 76,
+   "Actual Startup Time": 134.553,
+   "Actual Total Time": 428.636,
+   "Actual Rows": 669,
+   "Actual Loops": 1,
+   "Filter": "st_dwithin(geom, '0101000020E6100000EC2FBB270F6B49404BC8073D9BD54E40'::geography, '5000'::double precision, true)",
+   "Rows Removed by Filter": 216,
+   "Exact Heap Blocks": 710,
+   "Lossy Heap Blocks": 0,
+   "Plans": [
+    {
+     "Node Type": "Bitmap Index Scan",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Index Name": "idx_geo_char_geom",
+     "Startup Cost": 0.0,
+     "Total Cost": 19.21,
+     "Plan Rows": 374,
+     "Plan Width": 0,
+     "Actual Startup Time": 13.928,
+     "Actual Total Time": 13.929,
+     "Actual Rows": 885,
+     "Actual Loops": 1,
+     "Index Cond": "(geom && _st_expand('0101000020E6100000EC2FBB270F6B49404BC8073D9BD54E40'::geography, '5000'::double precision))"
+    }
+   ]
+  },
+  "Planning Time": 53.197,
+  "Triggers": [],
+  "Execution Time": 436.177
+ }
+]

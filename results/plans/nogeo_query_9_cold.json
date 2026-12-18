@@ -1,0 +1,117 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Sort",
+   "Parallel Aware": false,
+   "Startup Cost": 8178.23,
+   "Total Cost": 8178.29,
+   "Plan Rows": 26,
+   "Plan Width": 32,
+   "Actual Startup Time": 143.384,
+   "Actual Total Time": 143.392,
+   "Actual Rows": 26,
+   "Actual Loops": 1,
+   "Sort Key": [
+    "(count(c.id)) DESC"
+   ],
+   "Sort Method": "quicksort",
+   "Sort Space Used": 27,
+   "Sort Space Type": "Memory",
+   "Plans": [
+    {
+     "Node Type": "Aggregate",
+     "Strategy": "Sorted",
+     "Partial Mode": "Simple",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 61.4,
+     "Total Cost": 8177.62,
+     "Plan Rows": 26,
+     "Plan Width": 32,
+     "Actual Startup Time": 24.657,
+     "Actual Total Time": 143.129,
+     "Actual Rows": 26,
+     "Actual Loops": 1,
+     "Group Key": [
+      "m.id"
+     ],
+     "Plans": [
+      {
+       "Node Type": "Nested Loop",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Join Type": "Left",
+       "Startup Cost": 61.4,
+       "Total Cost": 8137.23,
+       "Plan Rows": 8025,
+       "Plan Width": 28,
+       "Actual Startup Time": 5.268,
+       "Actual Total Time": 134.749,
+       "Actual Rows": 31633,
+       "Actual Loops": 1,
+       "Inner Unique": false,
+       "Plans": [
+        {
+         "Node Type": "Index Scan",
+         "Parent Relationship": "Outer",
+         "Parallel Aware": false,
+         "Scan Direction": "Forward",
+         "Index Name": "municipal_entity_pkey",
+         "Relation Name": "municipal_entity",
+         "Alias": "m",
+         "Startup Cost": 0.14,
+         "Total Cost": 12.53,
+         "Plan Rows": 26,
+         "Plan Width": 52,
+         "Actual Startup Time": 1.112,
+         "Actual Total Time": 1.194,
+         "Actual Rows": 26,
+         "Actual Loops": 1
+        },
+        {
+         "Node Type": "Bitmap Heap Scan",
+         "Parent Relationship": "Inner",
+         "Parallel Aware": false,
+         "Relation Name": "character",
+         "Alias": "c",
+         "Startup Cost": 61.27,
+         "Total Cost": 309.4,
+         "Plan Rows": 309,
+         "Plan Width": 20,
+         "Actual Startup Time": 2.444,
+         "Actual Total Time": 4.724,
+         "Actual Rows": 1217,
+         "Actual Loops": 26,
+         "Recheck Cond": "((latitude >= m.min_latitude) AND (latitude <= m.max_latitude) AND (longitude >= m.min_longitude) AND (longitude <= m.max_longitude))",
+         "Rows Removed by Index Recheck": 0,
+         "Exact Heap Blocks": 21173,
+         "Lossy Heap Blocks": 0,
+         "Plans": [
+          {
+           "Node Type": "Bitmap Index Scan",
+           "Parent Relationship": "Outer",
+           "Parallel Aware": false,
+           "Index Name": "idx_nogeo_char_lat_lon",
+           "Startup Cost": 0.0,
+           "Total Cost": 61.19,
+           "Plan Rows": 309,
+           "Plan Width": 0,
+           "Actual Startup Time": 2.163,
+           "Actual Total Time": 2.163,
+           "Actual Rows": 1217,
+           "Actual Loops": 26,
+           "Index Cond": "((latitude >= m.min_latitude) AND (latitude <= m.max_latitude) AND (longitude >= m.min_longitude) AND (longitude <= m.max_longitude))"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 10.84,
+  "Triggers": [],
+  "Execution Time": 143.956
+ }
+]

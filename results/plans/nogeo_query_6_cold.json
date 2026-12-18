@@ -1,0 +1,89 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Nested Loop",
+   "Parallel Aware": false,
+   "Join Type": "Inner",
+   "Startup Cost": 2.95,
+   "Total Cost": 38302.25,
+   "Plan Rows": 12500,
+   "Plan Width": 79,
+   "Actual Startup Time": 1.539,
+   "Actual Total Time": 3568.321,
+   "Actual Rows": 12500,
+   "Actual Loops": 1,
+   "Inner Unique": false,
+   "Plans": [
+    {
+     "Node Type": "Seq Scan",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Relation Name": "starship",
+     "Alias": "s",
+     "Startup Cost": 0.0,
+     "Total Cost": 1146.0,
+     "Plan Rows": 12500,
+     "Plan Width": 72,
+     "Actual Startup Time": 0.075,
+     "Actual Total Time": 9.678,
+     "Actual Rows": 12500,
+     "Actual Loops": 1
+    },
+    {
+     "Node Type": "Limit",
+     "Parent Relationship": "Inner",
+     "Parallel Aware": false,
+     "Startup Cost": 2.95,
+     "Total Cost": 2.95,
+     "Plan Rows": 1,
+     "Plan Width": 23,
+     "Actual Startup Time": 0.28,
+     "Actual Total Time": 0.28,
+     "Actual Rows": 1,
+     "Actual Loops": 12500,
+     "Plans": [
+      {
+       "Node Type": "Sort",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Startup Cost": 2.95,
+       "Total Cost": 3.02,
+       "Plan Rows": 26,
+       "Plan Width": 23,
+       "Actual Startup Time": 0.277,
+       "Actual Total Time": 0.277,
+       "Actual Rows": 1,
+       "Actual Loops": 12500,
+       "Sort Key": [
+        "(('12742000'::double precision * asin(sqrt((power(sin((radians(((p.latitude - s.latitude))::double precision) / '2'::double precision)), '2'::double precision) + ((cos(radians((s.latitude)::double precision)) * cos(radians((p.latitude)::double precision))) * power(sin((radians(((p.longitude - s.longitude))::double precision) / '2'::double precision)), '2'::double precision)))))))"
+       ],
+       "Sort Method": "top-N heapsort",
+       "Sort Space Used": 25,
+       "Sort Space Type": "Memory",
+       "Plans": [
+        {
+         "Node Type": "Seq Scan",
+         "Parent Relationship": "Outer",
+         "Parallel Aware": false,
+         "Relation Name": "settlement",
+         "Alias": "p",
+         "Startup Cost": 0.0,
+         "Total Cost": 2.82,
+         "Plan Rows": 26,
+         "Plan Width": 23,
+         "Actual Startup Time": 0.013,
+         "Actual Total Time": 0.235,
+         "Actual Rows": 26,
+         "Actual Loops": 12500
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 11.244,
+  "Triggers": [],
+  "Execution Time": 3572.753
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Bitmap Heap Scan",
+   "Parallel Aware": false,
+   "Relation Name": "starship",
+   "Alias": "s",
+   "Startup Cost": 26.02,
+   "Total Cost": 1046.02,
+   "Plan Rows": 758,
+   "Plan Width": 63,
+   "Actual Startup Time": 0.639,
+   "Actual Total Time": 3.156,
+   "Actual Rows": 1193,
+   "Actual Loops": 1,
+   "Recheck Cond": "((geom)::geometry && '0103000020E61000000100000005000000CDCCCCCCCCCC4A400000000000C04F40CDCCCCCCCCCC4A403333333333D34F406666666666E64A403333333333D34F406666666666E64A400000000000C04F40CDCCCCCCCCCC4A400000000000C04F40'::geometry)",
+   "Rows Removed by Index Recheck": 0,
+   "Exact Heap Blocks": 729,
+   "Lossy Heap Blocks": 0,
+   "Plans": [
+    {
+     "Node Type": "Bitmap Index Scan",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Index Name": "idx_geo_ship_geom_geometry",
+     "Startup Cost": 0.0,
+     "Total Cost": 25.83,
+     "Plan Rows": 758,
+     "Plan Width": 0,
+     "Actual Startup Time": 0.458,
+     "Actual Total Time": 0.459,
+     "Actual Rows": 1193,
+     "Actual Loops": 1,
+     "Index Cond": "((geom)::geometry && '0103000020E61000000100000005000000CDCCCCCCCCCC4A400000000000C04F40CDCCCCCCCCCC4A403333333333D34F406666666666E64A403333333333D34F406666666666E64A400000000000C04F40CDCCCCCCCCCC4A400000000000C04F40'::geometry)"
+    }
+   ]
+  },
+  "Planning Time": 0.309,
+  "Triggers": [],
+  "Execution Time": 3.328
+ }
+]

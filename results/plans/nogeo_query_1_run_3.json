@@ -1,0 +1,44 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Bitmap Heap Scan",
+   "Parallel Aware": false,
+   "Relation Name": "character",
+   "Alias": "c",
+   "Startup Cost": 38.63,
+   "Total Cost": 1950.17,
+   "Plan Rows": 2,
+   "Plan Width": 84,
+   "Actual Startup Time": 2.249,
+   "Actual Total Time": 16.789,
+   "Actual Rows": 670,
+   "Actual Loops": 1,
+   "Recheck Cond": "((latitude >= 61.62375495495495495495) AND (latitude <= 61.71384504504504504505))",
+   "Rows Removed by Index Recheck": 0,
+   "Filter": "(((longitude)::double precision >= '50.741481920049175'::double precision) AND ((longitude)::double precision <= '50.93131807995082'::double precision) AND (('12742000'::double precision * asin(sqrt((power(sin((radians(((latitude - 61.6688))::double precision) / '2'::double precision)), '2'::double precision) + (('0.4745675962723065'::double precision * cos(radians((latitude)::double precision))) * power(sin((radians(((longitude - 50.8364))::double precision) / '2'::double precision)), '2'::double precision)))))) <= '5000'::double precision))",
+   "Rows Removed by Filter": 786,
+   "Exact Heap Blocks": 1018,
+   "Lossy Heap Blocks": 0,
+   "Plans": [
+    {
+     "Node Type": "Bitmap Index Scan",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Index Name": "idx_nogeo_char_lat",
+     "Startup Cost": 0.0,
+     "Total Cost": 38.63,
+     "Plan Rows": 1434,
+     "Plan Width": 0,
+     "Actual Startup Time": 1.739,
+     "Actual Total Time": 1.74,
+     "Actual Rows": 1456,
+     "Actual Loops": 1,
+     "Index Cond": "((latitude >= 61.62375495495495495495) AND (latitude <= 61.71384504504504504505))"
+    }
+   ]
+  },
+  "Planning Time": 0.937,
+  "Triggers": [],
+  "Execution Time": 17.197
+ }
+]

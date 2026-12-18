@@ -1,0 +1,42 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Bitmap Heap Scan",
+   "Parallel Aware": false,
+   "Relation Name": "starship",
+   "Alias": "s",
+   "Startup Cost": 60.57,
+   "Total Cost": 603.5,
+   "Plan Rows": 224,
+   "Plan Width": 63,
+   "Actual Startup Time": 2.045,
+   "Actual Total Time": 4.489,
+   "Actual Rows": 1193,
+   "Actual Loops": 1,
+   "Recheck Cond": "((latitude >= 63.50) AND (latitude <= 63.65) AND (longitude >= 53.60) AND (longitude <= 53.80))",
+   "Rows Removed by Index Recheck": 0,
+   "Exact Heap Blocks": 730,
+   "Lossy Heap Blocks": 0,
+   "Plans": [
+    {
+     "Node Type": "Bitmap Index Scan",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Index Name": "idx_nogeo_ship_lat_lon",
+     "Startup Cost": 0.0,
+     "Total Cost": 60.51,
+     "Plan Rows": 224,
+     "Plan Width": 0,
+     "Actual Startup Time": 1.72,
+     "Actual Total Time": 1.721,
+     "Actual Rows": 1193,
+     "Actual Loops": 1,
+     "Index Cond": "((latitude >= 63.50) AND (latitude <= 63.65) AND (longitude >= 53.60) AND (longitude <= 53.80))"
+    }
+   ]
+  },
+  "Planning Time": 0.593,
+  "Triggers": [],
+  "Execution Time": 4.685
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Sort",
+   "Parallel Aware": false,
+   "Startup Cost": 7438.41,
+   "Total Cost": 7438.41,
+   "Plan Rows": 2,
+   "Plan Width": 49,
+   "Actual Startup Time": 14.257,
+   "Actual Total Time": 14.266,
+   "Actual Rows": 51,
+   "Actual Loops": 1,
+   "Sort Key": [
+    "(count(c.id)) DESC"
+   ],
+   "Sort Method": "quicksort",
+   "Sort Space Used": 30,
+   "Sort Space Type": "Memory",
+   "Plans": [
+    {
+     "Node Type": "Aggregate",
+     "Strategy": "Sorted",
+     "Partial Mode": "Simple",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 24.3,
+     "Total Cost": 7438.4,
+     "Plan Rows": 2,
+     "Plan Width": 49,
+     "Actual Startup Time": 4.653,
+     "Actual Total Time": 14.145,
+     "Actual Rows": 51,
+     "Actual Loops": 1,
+     "Group Key": [
+      "f.id"
+     ],
+     "Plans": [
+      {
+       "Node Type": "Nested Loop",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Join Type": "Inner",
+       "Startup Cost": 24.3,
+       "Total Cost": 7438.37,
+       "Plan Rows": 2,
+       "Plan Width": 45,
+       "Actual Startup Time": 0.699,
+       "Actual Total Time": 13.652,
+       "Actual Rows": 504,
+       "Actual Loops": 1,
+       "Inner Unique": false,
+       "Join Filter": "(c.id_fraction = f.id)",
+       "Rows Removed by Join Filter": 26712,
+       "Plans": [
+        {
+         "Node Type": "Index Scan",
+         "Parent Relationship": "Outer",
+         "Parallel Aware": false,
+         "Scan Direction": "Forward",
+         "Index Name": "fraction_pkey",
+         "Relation Name": "fraction",
+         "Alias": "f",
+         "Startup Cost": 0.14,
+         "Total Cost": 12.95,
+         "Plan Rows": 54,
+         "Plan Width": 41,
+         "Actual Startup Time": 0.036,
+         "Actual Total Time": 0.108,
+         "Actual Rows": 54,
+         "Actual Loops": 1
+        },
+        {
+         "Node Type": "Materialize",
+         "Parent Relationship": "Inner",
+         "Parallel Aware": false,
+         "Startup Cost": 24.16,
+         "Total Cost": 7423.8,
+         "Plan Rows": 2,
+         "Plan Width": 8,
+         "Actual Startup Time": 0.012,
+         "Actual Total Time": 0.142,
+         "Actual Rows": 504,
+         "Actual Loops": 54,
+         "Plans": [
+          {
+           "Node Type": "Bitmap Heap Scan",
+           "Parent Relationship": "Outer",
+           "Parallel Aware": false,
+           "Relation Name": "character",
+           "Alias": "c",
+           "Startup Cost": 24.16,
+           "Total Cost": 7423.79,
+           "Plan Rows": 2,
+           "Plan Width": 8,
+           "Actual Startup Time": 0.627,
+           "Actual Total Time": 3.643,
+           "Actual Rows": 504,
+           "Actual Loops": 1,
+           "Filter": "st_dwithin(geom, '0101000020E6100000789CA223B99C4C40287E8CB96B495040'::geography, '10000'::double precision, true)",
+           "Rows Removed by Filter": 14,
+           "Exact Heap Blocks": 459,
+           "Lossy Heap Blocks": 0,
+           "Plans": [
+            {
+             "Node Type": "Bitmap Index Scan",
+             "Parent Relationship": "Outer",
+             "Parallel Aware": false,
+             "Index Name": "idx_geo_char_geom",
+             "Startup Cost": 0.0,
+             "Total Cost": 24.16,
+             "Plan Rows": 501,
+             "Plan Width": 0,
+             "Actual Startup Time": 0.431,
+             "Actual Total Time": 0.431,
+             "Actual Rows": 518,
+             "Actual Loops": 1,
+             "Index Cond": "(geom && _st_expand('0101000020E6100000789CA223B99C4C40287E8CB96B495040'::geography, '10000'::double precision))"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 4.171,
+  "Triggers": [],
+  "Execution Time": 14.514
+ }
+]

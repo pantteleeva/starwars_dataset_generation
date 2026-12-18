@@ -1,0 +1,144 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Limit",
+   "Parallel Aware": false,
+   "Startup Cost": 2946.56,
+   "Total Cost": 2946.57,
+   "Plan Rows": 1,
+   "Plan Width": 101,
+   "Actual Startup Time": 11.824,
+   "Actual Total Time": 11.835,
+   "Actual Rows": 20,
+   "Actual Loops": 1,
+   "Plans": [
+    {
+     "Node Type": "Sort",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 2946.56,
+     "Total Cost": 2946.57,
+     "Plan Rows": 1,
+     "Plan Width": 101,
+     "Actual Startup Time": 11.821,
+     "Actual Total Time": 11.827,
+     "Actual Rows": 20,
+     "Actual Loops": 1,
+     "Sort Key": [
+      "(st_distance(s.geom, '0101000020E6100000EC2FBB270F6B49404BC8073D9BD54E40'::geography, true))"
+     ],
+     "Sort Method": "top-N heapsort",
+     "Sort Space Used": 30,
+     "Sort Space Type": "Memory",
+     "Plans": [
+      {
+       "Node Type": "Nested Loop",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Join Type": "Inner",
+       "Startup Cost": 342.7,
+       "Total Cost": 2946.55,
+       "Plan Rows": 1,
+       "Plan Width": 101,
+       "Actual Startup Time": 3.079,
+       "Actual Total Time": 11.584,
+       "Actual Rows": 156,
+       "Actual Loops": 1,
+       "Inner Unique": false,
+       "Plans": [
+        {
+         "Node Type": "Bitmap Heap Scan",
+         "Parent Relationship": "Outer",
+         "Parallel Aware": false,
+         "Relation Name": "starship",
+         "Alias": "s",
+         "Startup Cost": 342.7,
+         "Total Cost": 2932.37,
+         "Plan Rows": 1,
+         "Plan Width": 92,
+         "Actual Startup Time": 2.998,
+         "Actual Total Time": 4.209,
+         "Actual Rows": 156,
+         "Actual Loops": 1,
+         "Recheck Cond": "(id_fraction = 1)",
+         "Rows Removed by Index Recheck": 0,
+         "Filter": "st_dwithin(geom, '0101000020E6100000EC2FBB270F6B49404BC8073D9BD54E40'::geography, '50000'::double precision, true)",
+         "Rows Removed by Filter": 12,
+         "Exact Heap Blocks": 156,
+         "Lossy Heap Blocks": 0,
+         "Plans": [
+          {
+           "Node Type": "BitmapAnd",
+           "Parent Relationship": "Outer",
+           "Parallel Aware": false,
+           "Startup Cost": 342.7,
+           "Total Cost": 342.7,
+           "Plan Rows": 171,
+           "Plan Width": 0,
+           "Actual Startup Time": 2.885,
+           "Actual Total Time": 2.886,
+           "Actual Rows": 0,
+           "Actual Loops": 1,
+           "Plans": [
+            {
+             "Node Type": "Bitmap Index Scan",
+             "Parent Relationship": "Member",
+             "Parallel Aware": false,
+             "Index Name": "idx_geo_ship_geom",
+             "Startup Cost": 0.0,
+             "Total Cost": 48.42,
+             "Plan Rows": 1069,
+             "Plan Width": 0,
+             "Actual Startup Time": 0.93,
+             "Actual Total Time": 0.931,
+             "Actual Rows": 1075,
+             "Actual Loops": 1,
+             "Index Cond": "(geom && _st_expand('0101000020E6100000EC2FBB270F6B49404BC8073D9BD54E40'::geography, '50000'::double precision))"
+            },
+            {
+             "Node Type": "Bitmap Index Scan",
+             "Parent Relationship": "Member",
+             "Parallel Aware": false,
+             "Index Name": "idx_geo_ship_fk",
+             "Startup Cost": 0.0,
+             "Total Cost": 294.04,
+             "Plan Rows": 2001,
+             "Plan Width": 0,
+             "Actual Startup Time": 1.821,
+             "Actual Total Time": 1.821,
+             "Actual Rows": 2001,
+             "Actual Loops": 1,
+             "Index Cond": "(id_fraction = 1)"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "Node Type": "Seq Scan",
+         "Parent Relationship": "Inner",
+         "Parallel Aware": false,
+         "Relation Name": "fraction",
+         "Alias": "f",
+         "Startup Cost": 0.0,
+         "Total Cost": 1.68,
+         "Plan Rows": 1,
+         "Plan Width": 41,
+         "Actual Startup Time": 0.005,
+         "Actual Total Time": 0.018,
+         "Actual Rows": 1,
+         "Actual Loops": 156,
+         "Filter": "(id = 1)",
+         "Rows Removed by Filter": 53
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 3.918,
+  "Triggers": [],
+  "Execution Time": 12.15
+ }
+]

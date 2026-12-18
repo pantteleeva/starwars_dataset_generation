@@ -1,0 +1,71 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Nested Loop",
+   "Parallel Aware": false,
+   "Join Type": "Inner",
+   "Startup Cost": 0.14,
+   "Total Cost": 166548.4,
+   "Plan Rows": 12500,
+   "Plan Width": 79,
+   "Actual Startup Time": 46.402,
+   "Actual Total Time": 1070.324,
+   "Actual Rows": 12500,
+   "Actual Loops": 1,
+   "Inner Unique": false,
+   "Plans": [
+    {
+     "Node Type": "Seq Scan",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Relation Name": "starship",
+     "Alias": "s",
+     "Startup Cost": 0.0,
+     "Total Cost": 1171.0,
+     "Plan Rows": 12500,
+     "Plan Width": 88,
+     "Actual Startup Time": 0.092,
+     "Actual Total Time": 66.21,
+     "Actual Rows": 12500,
+     "Actual Loops": 1
+    },
+    {
+     "Node Type": "Limit",
+     "Parent Relationship": "Inner",
+     "Parallel Aware": false,
+     "Startup Cost": 0.14,
+     "Total Cost": 13.21,
+     "Plan Rows": 1,
+     "Plan Width": 31,
+     "Actual Startup Time": 0.077,
+     "Actual Total Time": 0.078,
+     "Actual Rows": 1,
+     "Actual Loops": 12500,
+     "Plans": [
+      {
+       "Node Type": "Index Scan",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Scan Direction": "NoMovement",
+       "Index Name": "idx_geo_settlement_geom",
+       "Relation Name": "settlement",
+       "Alias": "p",
+       "Startup Cost": 0.14,
+       "Total Cost": 340.09,
+       "Plan Rows": 26,
+       "Plan Width": 31,
+       "Actual Startup Time": 0.075,
+       "Actual Total Time": 0.075,
+       "Actual Rows": 1,
+       "Actual Loops": 12500,
+       "Order By": "(geom <-> s.geom)"
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 13.005,
+  "Triggers": [],
+  "Execution Time": 1098.899
+ }
+]

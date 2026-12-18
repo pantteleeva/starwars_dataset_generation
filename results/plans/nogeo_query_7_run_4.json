@@ -1,0 +1,70 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Sort",
+   "Parallel Aware": false,
+   "Startup Cost": 3626.46,
+   "Total Cost": 3688.65,
+   "Plan Rows": 24875,
+   "Plan Width": 72,
+   "Actual Startup Time": 71.064,
+   "Actual Total Time": 71.106,
+   "Actual Rows": 337,
+   "Actual Loops": 1,
+   "Sort Key": [
+    "(count(*)) DESC"
+   ],
+   "Sort Method": "quicksort",
+   "Sort Space Used": 51,
+   "Sort Space Type": "Memory",
+   "Plans": [
+    {
+     "Node Type": "Aggregate",
+     "Strategy": "Hashed",
+     "Partial Mode": "Simple",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 1312.79,
+     "Total Cost": 1810.29,
+     "Plan Rows": 24875,
+     "Plan Width": 72,
+     "Actual Startup Time": 70.45,
+     "Actual Total Time": 70.783,
+     "Actual Rows": 337,
+     "Actual Loops": 1,
+     "Group Key": [
+      "floor((latitude / 0.1))",
+      "floor((longitude / 0.1))"
+     ],
+     "Planned Partitions": 0,
+     "HashAgg Batches": 1,
+     "Peak Memory Usage": 817,
+     "Disk Usage": 0,
+     "Plans": [
+      {
+       "Node Type": "Index Only Scan",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Scan Direction": "Forward",
+       "Index Name": "idx_nogeo_char_lat_lon",
+       "Relation Name": "character",
+       "Alias": "c",
+       "Startup Cost": 0.29,
+       "Total Cost": 1125.29,
+       "Plan Rows": 25000,
+       "Plan Width": 64,
+       "Actual Startup Time": 0.024,
+       "Actual Total Time": 48.741,
+       "Actual Rows": 25000,
+       "Actual Loops": 1,
+       "Heap Fetches": 0
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 0.223,
+  "Triggers": [],
+  "Execution Time": 71.858
+ }
+]

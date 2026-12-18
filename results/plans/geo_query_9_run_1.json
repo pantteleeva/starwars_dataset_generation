@@ -1,0 +1,102 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Sort",
+   "Parallel Aware": false,
+   "Startup Cost": 321.54,
+   "Total Cost": 321.6,
+   "Plan Rows": 26,
+   "Plan Width": 32,
+   "Actual Startup Time": 93.076,
+   "Actual Total Time": 93.08,
+   "Actual Rows": 26,
+   "Actual Loops": 1,
+   "Sort Key": [
+    "(count(c.id)) DESC"
+   ],
+   "Sort Method": "quicksort",
+   "Sort Space Used": 27,
+   "Sort Space Type": "Memory",
+   "Plans": [
+    {
+     "Node Type": "Aggregate",
+     "Strategy": "Hashed",
+     "Partial Mode": "Simple",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 320.67,
+     "Total Cost": 320.93,
+     "Plan Rows": 26,
+     "Plan Width": 32,
+     "Actual Startup Time": 93.037,
+     "Actual Total Time": 93.048,
+     "Actual Rows": 26,
+     "Actual Loops": 1,
+     "Group Key": [
+      "m.id"
+     ],
+     "Planned Partitions": 0,
+     "HashAgg Batches": 1,
+     "Peak Memory Usage": 24,
+     "Disk Usage": 0,
+     "Plans": [
+      {
+       "Node Type": "Nested Loop",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Join Type": "Left",
+       "Startup Cost": 0.41,
+       "Total Cost": 317.42,
+       "Plan Rows": 650,
+       "Plan Width": 28,
+       "Actual Startup Time": 0.176,
+       "Actual Total Time": 72.296,
+       "Actual Rows": 31633,
+       "Actual Loops": 1,
+       "Inner Unique": false,
+       "Plans": [
+        {
+         "Node Type": "Seq Scan",
+         "Parent Relationship": "Outer",
+         "Parallel Aware": false,
+         "Relation Name": "municipal_entity",
+         "Alias": "m",
+         "Startup Cost": 0.0,
+         "Total Cost": 1.26,
+         "Plan Rows": 26,
+         "Plan Width": 52,
+         "Actual Startup Time": 0.036,
+         "Actual Total Time": 0.077,
+         "Actual Rows": 26,
+         "Actual Loops": 1
+        },
+        {
+         "Node Type": "Index Scan",
+         "Parent Relationship": "Inner",
+         "Parallel Aware": false,
+         "Scan Direction": "NoMovement",
+         "Index Name": "idx_geo_char_geom_geometry",
+         "Relation Name": "character",
+         "Alias": "c",
+         "Startup Cost": 0.41,
+         "Total Cost": 12.14,
+         "Plan Rows": 2,
+         "Plan Width": 36,
+         "Actual Startup Time": 0.076,
+         "Actual Total Time": 2.248,
+         "Actual Rows": 1217,
+         "Actual Loops": 26,
+         "Index Cond": "((geom)::geometry && st_makeenvelope((m.min_longitude)::double precision, (m.min_latitude)::double precision, (m.max_longitude)::double precision, (m.max_latitude)::double precision, 4326))",
+         "Rows Removed by Index Recheck": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 0.652,
+  "Triggers": [],
+  "Execution Time": 93.212
+ }
+]

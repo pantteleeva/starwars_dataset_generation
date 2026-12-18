@@ -1,0 +1,537 @@
+table,id,name
+municipal_entity,1,МО Сыктывкар
+municipal_entity,2,МО Воркута
+municipal_entity,3,МО Ухта
+municipal_entity,4,МО Печора
+municipal_entity,5,МО Усинск
+municipal_entity,6,МО Инта
+municipal_entity,7,МО Сосногорск
+municipal_entity,8,МО Емва
+municipal_entity,9,МО Вуктыл
+municipal_entity,10,МО Микунь
+municipal_entity,11,МО Усть-Кулом
+municipal_entity,12,МО Объячево
+municipal_entity,13,МО Айкино
+municipal_entity,14,МО Визинга
+municipal_entity,15,МО Корткерос
+municipal_entity,16,МО Троицко-Печорск
+municipal_entity,17,МО Усть-Цильма
+municipal_entity,18,МО Ижма
+municipal_entity,19,МО Усть-Вымь
+municipal_entity,20,МО Койгородок
+municipal_entity,21,МО Ветью
+municipal_entity,22,МО Сторожевск
+municipal_entity,23,МО Усогорск
+municipal_entity,24,МО Кослан
+municipal_entity,25,МО Летка
+municipal_entity,26,МО Благоево
+settlement,1,Сыктывкар
+settlement,2,Воркута
+settlement,3,Ухта
+settlement,4,Печора
+settlement,5,Усинск
+settlement,6,Инта
+settlement,7,Сосногорск
+settlement,8,Емва
+settlement,9,Вуктыл
+settlement,10,Микунь
+settlement,11,Усть-Кулом
+settlement,12,Объячево
+settlement,13,Айкино
+settlement,14,Визинга
+settlement,15,Корткерос
+settlement,16,Троицко-Печорск
+settlement,17,Усть-Цильма
+settlement,18,Ижма
+settlement,19,Усть-Вымь
+settlement,20,Койгородок
+settlement,21,Ветью
+settlement,22,Сторожевск
+settlement,23,Усогорск
+settlement,24,Кослан
+settlement,25,Летка
+settlement,26,Благоево
+fraction,1,Альянс повстанцев
+fraction,2,Галактическая Империя
+fraction,3,Фермеры
+fraction,4,Независимый
+fraction,5,Орден джедаев
+fraction,6,Джабба Хатт
+fraction,7,Криминал
+fraction,8,Ивоки
+fraction,9,Торговая федерация
+fraction,10,Галактическая Республика
+fraction,11,Гунганы
+fraction,12,Набу
+fraction,13,Ситхи
+fraction,14,Сепаратисты
+fraction,15,Камино
+fraction,16,Вуки
+fraction,17,Утапау
+fraction,18,Сопротивление
+fraction,19,Первый Орден
+fraction,20,Пираты
+fraction,21,Мандалор
+fraction,22,Фритаун
+fraction,23,Новая Республика
+fraction,24,Каганат Звёздной Росы
+fraction,25,Орден Вечного Неба
+fraction,26,Союз Свободных Планет
+fraction,27,Тёмный Путь Орков
+fraction,28,Дом Чёрного Солнца
+fraction,29,Империя Золотого Драконьего Когтя
+fraction,30,Ратное Братство Аргона
+fraction,31,Лига Мечей Хелльмарша
+fraction,32,Флот Древних Мертвецов
+fraction,33,Тайная Гильдия Невидимых Ночных Лун
+fraction,34,Корпорация Туманности Чернава
+fraction,35,Воинствующий Дом Шести Гневных Богов
+fraction,36,Братство Жёлтого Дракона
+fraction,37,Гильдия Повелителей Бездны
+fraction,38,Царство Полуночных Волков
+fraction,39,Ордос Железных Псов
+fraction,40,Династия Кровавых Щупалец
+fraction,41,Звёздный Легион Красных Черепов
+fraction,42,Шёпот Безмолвных Ветров
+fraction,43,Армия Неистовых Теней
+fraction,44,Пожиратели Проклятых Звёзд
+fraction,45,Всадники Чёрного Ветра
+fraction,46,Храм Бессмертных Колдунов
+fraction,47,Зелёный Флот Забытых Лесов
+fraction,48,Секта Разломанных Сердец
+fraction,49,Колония Заключённых Космического Огня
+fraction,50,Семь Королей Осколка Галактики
+fraction,51,Безликая Империя Скрытого Света
+fraction,52,Подземный Совет Глубоких Миров
+fraction,53,Правительство Странников Тумана
+fraction,54,Жрецы Горящего Сердца
+kind,1,Человек
+kind,2,Дроид
+kind,3,Вуки
+kind,4,Родианец
+kind,5,Хатт
+kind,6,Неизвестно
+kind,7,Траскандиец
+kind,8,Каламари
+kind,9,Ивок
+kind,10,Суллустанец
+kind,11,Неймодианец
+kind,12,Гунган
+kind,13,Тойдарианец
+kind,14,Дуго
+kind,15,Забрак
+kind,16,Тви'лек
+kind,17,Алеериан
+kind,18,Ксавиан
+kind,19,Цереанин
+kind,20,Наутоланин
+kind,21,Иктотчи
+kind,22,Куи'лиан
+kind,23,Кел-дор
+kind,24,Чагриин
+kind,25,Геонозианец
+kind,26,Миралука
+kind,27,Кловианка
+kind,28,Бесалиск
+kind,29,Каминоанец
+kind,30,Скиако
+kind,31,Муун
+kind,32,Тогрута
+kind,33,Киборг
+kind,34,Умбаранка
+kind,35,Пау'ан
+kind,36,Ласан
+kind,37,Кйффер
+kind,38,Датомирка
+kind,39,Чисс
+kind,40,Арктонианцы
+kind,41,Громириды
+kind,42,Крайтены
+kind,43,Эфирийцы
+kind,44,Мегалиты
+kind,45,Силуриане
+kind,46,Ригеллиане
+kind,47,Тагариды
+kind,48,Зелоты
+kind,49,Шрайки
+kind,50,Бронтозеи
+kind,51,Кораксаны
+kind,52,Геллерионы
+kind,53,Орионцы
+kind,54,Стражи Сумерек
+kind,55,Хроносферы
+kind,56,Лунги
+kind,57,Ксеносы
+kind,58,Фазмы
+kind,59,Пламенные Рыцари
+kind,60,Нейрософы
+kind,61,Иллусоры
+kind,62,Тарсиане
+kind,63,Астралы
+kind,64,Дитрихины
+kind,65,Доминаторы
+kind,66,Плазмоиды
+kind,67,Ахемены
+kind,68,Циклопарии
+kind,69,Тени Вечности
+kind,70,Белые Короли
+kind,71,Синеглазы
+character_class,1,Джедай
+character_class,2,Протокольный
+character_class,3,Астромех
+character_class,4,Ситх
+character_class,5,Дипломат
+character_class,6,Фермер
+character_class,7,Пилот
+character_class,8,Офицер
+character_class,9,Воин
+character_class,10,Контрабандист
+character_class,11,Охотник
+character_class,12,Босс
+character_class,13,Кибер
+character_class,14,Адмирал
+character_class,15,Политик
+character_class,16,Лидер
+character_class,17,Торговец
+character_class,18,Гонщик
+character_class,19,Капитан
+character_class,20,Рабыня
+character_class,21,Слуга
+character_class,22,Служанка
+character_class,23,Падаван
+character_class,24,Повар
+character_class,25,Менеджер
+character_class,26,Библиотекарь
+character_class,27,Инженер
+character_class,28,Банкир
+character_class,29,Генерал
+character_class,30,Помощник
+character_class,31,Посол
+character_class,32,Солдат
+character_class,33,Пират
+character_class,34,Мандалорец
+character_class,35,Снайпер
+character_class,36,Маршал
+character_class,37,Разведчик
+character_class,38,Охранник
+character_class,39,Страж
+character_class,40,Инквизитор
+character_class,41,Космический капитан
+character_class,42,Исследователь аномалий
+character_class,43,Инженер-роботехник
+character_class,44,Бортовой механик
+character_class,45,Командор флота
+character_class,46,Оператор космопорта
+character_class,47,Штурман дальнего следования
+character_class,48,Технарь по гипердвигателям
+character_class,49,Киборг-разведчик
+character_class,50,Астролог-консультант
+character_class,51,Командер спецназ
+character_class,52,Капитан медицинской службы
+character_class,53,Мастер-ремесленник корабля
+character_class,54,Жрец межгалактической веры
+character_class,55,Дипломат Галактического совета
+character_class,56,Гравитационный пилот
+character_class,57,Телепатический связной
+character_class,58,Охранник космического форпоста
+character_class,59,Пират-грабители астероидов
+character_class,60,Межзвездный гид-проводник
+character_class,61,Администратор колонии планет
+character_class,62,Лётчик-испытатель ракетных кораблей
+character_class,63,Учёный-хронобиолог космоса
+character_class,64,Корреспондент межпланетного агентства новостей
+character_class,65,Артиллерист боевой станции
+character_class,66,Биолог-экзопланета-исследователь
+character_class,67,Торговец уникальными артефактами
+character_class,68,Страж правопорядка сектора
+character_class,69,Фриланс-программист космических сетей
+character_class,70,Специалист по созданию внеземных интерфейсов
+character_class,71,Тюремщик галактической тюрьмы
+starship_class,1,Корвет
+starship_class,2,Разрушитель
+starship_class,3,Десантный
+starship_class,4,Боевая станция
+starship_class,5,YT-1300
+starship_class,6,Бомбардировщик
+starship_class,7,Истребитель
+starship_class,8,Суперразрушитель
+starship_class,9,Транспорт
+starship_class,10,Firespray-31
+starship_class,11,Шаттл
+starship_class,12,Фрегат
+starship_class,13,Крейсер
+starship_class,14,Перехватчик
+starship_class,15,Управление
+starship_class,16,Стелс-истребитель
+starship_class,17,Баржа
+starship_class,18,Грузовой
+starship_class,19,Штурмовой
+starship_class,20,Скифф
+starship_class,21,ST-70
+starship_class,22,VCX-100
+starship_class,23,Мега-разрушитель
+starship_class,24,Субмарина
+starship_class,25,Дредноут
+starship_class,26,Носитель
+starship_class,27,YT-2400
+starship_class,28,HWK-290
+starship_class,29,Громовержец-17К
+starship_class,30,Златогорец Д15
+starship_class,31,Стальной Щит-4М
+starship_class,32,Небесный Меч МС-9А
+starship_class,33,Солнечный Клинок Р-8Х
+starship_class,34,Ледяной Страж НТ-6Б
+starship_class,35,Звёздный Вихрь КФ-5Д
+starship_class,36,Космический Парус ЕР-3У
+starship_class,37,Огненный Град АР-10
+starship_class,38,Буревестник-12Н
+starship_class,39,Грозный Утёс ТГ-8
+starship_class,40,Чёрная Воронка ЗС-7
+starship_class,41,Пламенный Лев ФВ-4М
+starship_class,42,Меткий Орёл ЛК-11
+starship_class,43,Воздушный Хищник СШ-6Л
+starship_class,44,Утренний Рассвет ЮВ-5К
+starship_class,45,Летучий Рыцарь ПВ-3И
+starship_class,46,Властелин Полей ИС-8Е
+starship_class,47,Горящий Феникс МТ-9Х
+starship_class,48,Быстрый Буря БН-7У
+starship_class,49,Стальные Крылья БК-15М
+starship_class,50,Тёмный Взлёт ТВ-6П
+starship_class,51,Жестокий Кулак ШВ-4Д
+starship_class,52,Молния Ветра СВ-8Х
+starship_class,53,Серый Волк РВ-5М
+starship_class,54,Вечерний Шторм ЕС-7Л
+starship_class,55,Звёздный Конь АК-12К
+starship_class,56,Северный Медведь ЭО-9Н
+starship_class,57,Пернатый Воин ПС-6И
+starship_class,58,Рассекающий Туман ТР-8У
+starship_class,59,Тайфун Горизонта ТГ-10Х
+starship_class,60,Боевая Спираль РС-5У
+transport_class,1,Вездеход
+transport_class,2,Спидер
+transport_class,3,Истребитель
+transport_class,4,Бомбардировщик
+transport_class,5,Шагоход
+transport_class,6,Автомобиль
+transport_class,7,Баржа
+transport_class,8,Скифф
+transport_class,9,Перехватчик
+transport_class,10,Байк
+transport_class,11,Дроид
+transport_class,12,Транспорт
+transport_class,13,Танк
+transport_class,14,Платформа
+transport_class,15,Десантный
+transport_class,16,Ганшип
+transport_class,17,Субмарина
+transport_class,18,Аппарат
+transport_class,19,Грузовик
+transport_class,20,Град-Орион
+transport_class,21,Астрея-Десантница
+transport_class,22,Сармат-Метеор
+transport_class,23,Кузьма-Стрелец
+transport_class,24,Меч-Космос
+transport_class,25,Циклон-Вулкан
+transport_class,26,Спектр-Пульсар
+transport_class,27,Алмаз-Альбинос
+transport_class,28,Тополь-Громовержец
+transport_class,29,Зевс-Ледокол
+transport_class,30,Двина-Туманность
+transport_class,31,Урал-Небо
+transport_class,32,Тайфун-Смерч
+transport_class,33,Русич-Щит
+transport_class,34,Звезда-Буревестник
+transport_class,35,Ладья-Излом
+transport_class,36,Чайка-Комета
+transport_class,37,Беркут-Искра
+transport_class,38,Хатис-Феникс
+transport_class,39,Сириус-Щупальце
+transport_class,40,Ракета-Жало
+transport_class,41,Полюс-Север
+transport_class,42,Арго-Странник
+transport_class,43,Орёл-Предсказатель
+transport_class,44,Космос-Молния
+transport_class,45,Баргузин-Прицел
+transport_class,46,Горизонт-Планета
+transport_class,47,Амур-Облако
+transport_class,48,Пегас-Буря
+transport_class,49,Волга-Река
+transport_class,50,Нева-Пламя
+transport_class,51,Океан-Шторм
+transport_class,52,Беларус-Выстрел
+manufacturer,1,Corellian
+manufacturer,2,Kuat
+manufacturer,3,Sienar
+manufacturer,4,Империя
+manufacturer,5,Koensayr
+manufacturer,6,Incom
+manufacturer,7,Gallofree
+manufacturer,8,Cygnus
+manufacturer,9,Mon Calamari
+manufacturer,10,Slayn & Korpil
+manufacturer,11,Hoersch-Kessel
+manufacturer,12,Theed
+manufacturer,13,Botajef
+manufacturer,14,Rothana
+manufacturer,15,Feethan
+manufacturer,16,Неизвестно
+manufacturer,17,Sienar-Jaemus
+manufacturer,18,Kuat-Entralla
+manufacturer,19,Free Dac
+manufacturer,20,Incom-FreiTek
+manufacturer,21,FreiTek
+manufacturer,22,MandalMotors
+manufacturer,23,Corellia Mining
+manufacturer,24,SoroSuub
+manufacturer,25,Bespin Motors
+manufacturer,26,Ubrikkian
+manufacturer,27,Aratech
+manufacturer,28,Xi Char
+manufacturer,29,Baktoid
+manufacturer,30,Haor Chall
+manufacturer,31,Huppla
+manufacturer,32,Otoh Gunga
+manufacturer,33,Вуки
+manufacturer,34,Mobquet
+manufacturer,35,NovaStarTech
+manufacturer,36,CosmoCore
+manufacturer,37,GalacticCore
+manufacturer,38,AstroXCorp
+manufacturer,39,ZenithTech
+manufacturer,40,AuroraSys
+manufacturer,41,LuminaEngineering
+manufacturer,42,StellarDrive
+manufacturer,43,CygnusRobotics
+manufacturer,44,OrionAI
+manufacturer,45,SolarisMech
+manufacturer,46,TerraSpire
+manufacturer,47,QuantumFlux
+manufacturer,48,XenonCore
+manufacturer,49,ElysiumLabs
+manufacturer,50,HyperWave
+manufacturer,51,Heliosys
+manufacturer,52,ExoCrafts
+manufacturer,53,DeltaRover
+manufacturer,54,MeteoriteEngines
+manufacturer,55,DeepSpaceComm
+manufacturer,56,AlphaPrime
+manufacturer,57,ThunderGale
+manufacturer,58,VoidQuest
+manufacturer,59,ArcturusCom
+manufacturer,60,StarfallDevices
+manufacturer,61,BlackHawkAerospace
+manufacturer,62,JupiterNet
+manufacturer,63,PlasmaWorks
+manufacturer,64,OmegaForge
+ers,1,Галактическая гражданская война
+ers,2,Войны клонов
+ers,3,Древняя Республика
+ers,4,Все эпохи
+ers,5,Эра Первого Ордена
+ers,6,Мандалорские войны
+artifact_type,1,Световой меч
+artifact_type,2,Двойной световой меч
+artifact_type,3,Голокрон
+artifact_type,4,Кристалл
+artifact_type,5,Шлем
+artifact_type,6,Бластер
+artifact_type,7,Лук-арбалет
+artifact_type,8,Маска
+artifact_type,9,Световой посох
+artifact_type,10,"Астрал-кристалл»,"
+artifact_type,11,"Звездный ключник»,"
+artifact_type,12,"Гравитон-ядро»,"
+artifact_type,13,"Эфирная матрица»,"
+artifact_type,14,"Космодиск Мёбиуса»,"
+artifact_type,15,"Квантовый скейпер»,"
+artifact_type,16,"Бесконечный транзистор»,"
+artifact_type,17,"Антиматериальная сфера»,"
+artifact_type,18,"Синтезатор звездной пыли»,"
+artifact_type,19,"Лазуритовая линза»,"
+artifact_type,20,"Дыхание гиперпространства»,"
+artifact_type,21,"Туманность-хранитель»,"
+artifact_type,22,"Темпоральный резонатор»,"
+artifact_type,23,"Импульсный кристалл Пифагора»,"
+artifact_type,24,"Реликтовый щит Ориона»,"
+artifact_type,25,"Страж небесных врат»,"
+artifact_type,26,"Шкатулка межзвездных путей»,"
+artifact_type,27,"Генератор психосферы»,"
+artifact_type,28,"Камень затишья бездны»,"
+artifact_type,29,"Хронокапсула Теслы»,"
+artifact_type,30,"Телепортатор Левенгука»,"
+artifact_type,31,"Звездное зеркало Феникса»,"
+artifact_type,32,"Фантомный компас Кеплера»,"
+artifact_type,33,"Ключ хронотрона»,"
+artifact_type,34,"Ускоритель антигравитации»,"
+artifact_type,35,"Голографический триптих Галлея»,"
+artifact_type,36,"Осколок кремня богов»,"
+artifact_type,37,"Пыльца древних светил»,"
+artifact_type,38,"Межгалактическая карта Велеса»,"
+weapon,1,Электроплазма
+weapon,2,Бластер
+weapon,3,Винтовка
+weapon,4,Лук-арбалет
+weapon,5,Бластер DL-44
+weapon,6,Бластеры
+weapon,7,Копьё
+weapon,8,Молния силы
+weapon,9,Бо-винтовка
+weapon,10,Двойной меч
+weapon,11,Сила
+weapon,12,Тяжёлый бластер
+weapon,13,Лазерные пушки
+weapon,14,Торпеды
+weapon,15,Тяжёлые лазеры
+weapon,16,Лазеры
+weapon,17,Лазерная пушка
+weapon,18,Ракеты
+weapon,19,Тяжёлая пушка
+weapon,20,Инерционный клинок
+weapon,21,Гравитационный меч
+weapon,22,Квантовый бластер
+weapon,23,Фотонный арбалет
+weapon,24,Магнитный карабин
+weapon,25,Антиматериальная винтовка
+weapon,26,Лазерный тесак
+weapon,27,Рельсотронная пушка
+weapon,28,Термоядерный топор
+weapon,29,Радиационная игла
+weapon,30,Электронный дробовик
+weapon,31,Нейтринное ружьё
+weapon,32,Плазменный кинжал
+weapon,33,Протоновый револьвер
+weapon,34,Микроволновый щит
+weapon,35,Атомарный нож
+weapon,36,Сверхсветовая сабля
+weapon,37,Тёмный лазер
+weapon,38,Гамма-пистолет
+weapon,39,Сингулярный копьё
+weapon,40,Температурный кастет
+weapon,41,Электростатический наручник
+weapon,42,Гиперзвуковой ножницы
+weapon,43,Зональный электрошокер
+weapon,44,Голографическая дубинка
+weapon,45,Радиоактивный посох
+weapon,46,Ультразвуковая булава
+weapon,47,Эфирный молоток
+weapon,48,Инфракрасный кистень
+weapon,49,Молекулярный клинок
+weapon,50,Невесомый цеп
+weapon,51,Энергетические наручные перчатки
+lightsaber_color,1,Синий
+lightsaber_color,2,Красный
+lightsaber_color,3,Зелёный
+lightsaber_color,4,Двойной красный
+lightsaber_color,5,Фиолетовый
+lightsaber_color,6,Коллекция световых мечей
+lightsaber_color,7,Два белых
+lightsaber_color,8,Жёлтый
+lightsaber_color,9,Тройной красный
+lightsaber_color,10,Красный/Фиолетовый
+lightsaber_color,11,Жёлтый двойной
+lightsaber_color,12,Три меча
+lightsaber_color,13,Красный изогнутый
+lightsaber_color,14,Двойной
+lightsaber_color,15,Синий/Двойной
+lightsaber_color,16,Тёмный меч
+lightsaber_color,17,Два красных

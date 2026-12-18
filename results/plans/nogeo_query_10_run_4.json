@@ -1,0 +1,144 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Limit",
+   "Parallel Aware": false,
+   "Startup Cost": 914.83,
+   "Total Cost": 914.83,
+   "Plan Rows": 1,
+   "Plan Width": 101,
+   "Actual Startup Time": 9.083,
+   "Actual Total Time": 9.096,
+   "Actual Rows": 20,
+   "Actual Loops": 1,
+   "Plans": [
+    {
+     "Node Type": "Sort",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 914.83,
+     "Total Cost": 914.83,
+     "Plan Rows": 1,
+     "Plan Width": 101,
+     "Actual Startup Time": 9.081,
+     "Actual Total Time": 9.089,
+     "Actual Rows": 20,
+     "Actual Loops": 1,
+     "Sort Key": [
+      "(('12742000'::double precision * asin(sqrt((power(sin((radians(((s.latitude - 61.6688))::double precision) / '2'::double precision)), '2'::double precision) + (('0.4745675962723065'::double precision * cos(radians((s.latitude)::double precision))) * power(sin((radians(((s.longitude - 50.8364))::double precision) / '2'::double precision)), '2'::double precision)))))))"
+     ],
+     "Sort Method": "top-N heapsort",
+     "Sort Space Used": 30,
+     "Sort Space Type": "Memory",
+     "Plans": [
+      {
+       "Node Type": "Nested Loop",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Join Type": "Inner",
+       "Startup Cost": 333.39,
+       "Total Cost": 914.82,
+       "Plan Rows": 1,
+       "Plan Width": 101,
+       "Actual Startup Time": 1.681,
+       "Actual Total Time": 8.868,
+       "Actual Rows": 156,
+       "Actual Loops": 1,
+       "Inner Unique": false,
+       "Plans": [
+        {
+         "Node Type": "Bitmap Heap Scan",
+         "Parent Relationship": "Outer",
+         "Parallel Aware": false,
+         "Relation Name": "starship",
+         "Alias": "s",
+         "Startup Cost": 333.39,
+         "Total Cost": 913.08,
+         "Plan Rows": 1,
+         "Plan Width": 76,
+         "Actual Startup Time": 1.629,
+         "Actual Total Time": 3.621,
+         "Actual Rows": 156,
+         "Actual Loops": 1,
+         "Recheck Cond": "((latitude >= 61.21834954954954954955) AND (latitude <= 62.11925045045045045045) AND (id_fraction = 1))",
+         "Rows Removed by Index Recheck": 0,
+         "Filter": "(((longitude)::double precision >= '49.88721920049176'::double precision) AND ((longitude)::double precision <= '51.78558079950824'::double precision) AND (('12742000'::double precision * asin(sqrt((power(sin((radians(((latitude - 61.6688))::double precision) / '2'::double precision)), '2'::double precision) + (('0.4745675962723065'::double precision * cos(radians((latitude)::double precision))) * power(sin((radians(((longitude - 50.8364))::double precision) / '2'::double precision)), '2'::double precision)))))) <= '50000'::double precision))",
+         "Rows Removed by Filter": 64,
+         "Exact Heap Blocks": 197,
+         "Lossy Heap Blocks": 0,
+         "Plans": [
+          {
+           "Node Type": "BitmapAnd",
+           "Parent Relationship": "Outer",
+           "Parallel Aware": false,
+           "Startup Cost": 333.39,
+           "Total Cost": 333.39,
+           "Plan Rows": 237,
+           "Plan Width": 0,
+           "Actual Startup Time": 1.529,
+           "Actual Total Time": 1.531,
+           "Actual Rows": 0,
+           "Actual Loops": 1,
+           "Plans": [
+            {
+             "Node Type": "Bitmap Index Scan",
+             "Parent Relationship": "Member",
+             "Parallel Aware": false,
+             "Index Name": "idx_nogeo_ship_lat",
+             "Startup Cost": 0.0,
+             "Total Cost": 39.1,
+             "Plan Rows": 1482,
+             "Plan Width": 0,
+             "Actual Startup Time": 0.517,
+             "Actual Total Time": 0.517,
+             "Actual Rows": 1482,
+             "Actual Loops": 1,
+             "Index Cond": "((latitude >= 61.21834954954954954955) AND (latitude <= 62.11925045045045045045))"
+            },
+            {
+             "Node Type": "Bitmap Index Scan",
+             "Parent Relationship": "Member",
+             "Parallel Aware": false,
+             "Index Name": "idx_nogeo_ship_fk",
+             "Startup Cost": 0.0,
+             "Total Cost": 294.04,
+             "Plan Rows": 2001,
+             "Plan Width": 0,
+             "Actual Startup Time": 0.845,
+             "Actual Total Time": 0.846,
+             "Actual Rows": 2001,
+             "Actual Loops": 1,
+             "Index Cond": "(id_fraction = 1)"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "Node Type": "Seq Scan",
+         "Parent Relationship": "Inner",
+         "Parallel Aware": false,
+         "Relation Name": "fraction",
+         "Alias": "f",
+         "Startup Cost": 0.0,
+         "Total Cost": 1.68,
+         "Plan Rows": 1,
+         "Plan Width": 41,
+         "Actual Startup Time": 0.003,
+         "Actual Total Time": 0.013,
+         "Actual Rows": 1,
+         "Actual Loops": 156,
+         "Filter": "(id = 1)",
+         "Rows Removed by Filter": 53
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 0.548,
+  "Triggers": [],
+  "Execution Time": 9.374
+ }
+]

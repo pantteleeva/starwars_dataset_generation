@@ -1,0 +1,67 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Sort",
+   "Parallel Aware": false,
+   "Startup Cost": 4912.17,
+   "Total Cost": 4974.36,
+   "Plan Rows": 24875,
+   "Plan Width": 72,
+   "Actual Startup Time": 108.653,
+   "Actual Total Time": 108.712,
+   "Actual Rows": 337,
+   "Actual Loops": 1,
+   "Sort Key": [
+    "(count(*)) DESC"
+   ],
+   "Sort Method": "quicksort",
+   "Sort Space Used": 51,
+   "Sort Space Type": "Memory",
+   "Plans": [
+    {
+     "Node Type": "Aggregate",
+     "Strategy": "Hashed",
+     "Partial Mode": "Simple",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Startup Cost": 2598.5,
+     "Total Cost": 3096.0,
+     "Plan Rows": 24875,
+     "Plan Width": 72,
+     "Actual Startup Time": 107.669,
+     "Actual Total Time": 108.243,
+     "Actual Rows": 337,
+     "Actual Loops": 1,
+     "Group Key": [
+      "floor((latitude / 0.1))",
+      "floor((longitude / 0.1))"
+     ],
+     "Planned Partitions": 0,
+     "HashAgg Batches": 1,
+     "Peak Memory Usage": 817,
+     "Disk Usage": 0,
+     "Plans": [
+      {
+       "Node Type": "Seq Scan",
+       "Parent Relationship": "Outer",
+       "Parallel Aware": false,
+       "Relation Name": "character",
+       "Alias": "c",
+       "Startup Cost": 0.0,
+       "Total Cost": 2411.0,
+       "Plan Rows": 25000,
+       "Plan Width": 64,
+       "Actual Startup Time": 0.061,
+       "Actual Total Time": 76.494,
+       "Actual Rows": 25000,
+       "Actual Loops": 1
+      }
+     ]
+    }
+   ]
+  },
+  "Planning Time": 0.65,
+  "Triggers": [],
+  "Execution Time": 110.717
+ }
+]
